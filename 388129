@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قناة اليوتيوب</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      backdrop-filter: brightness(0.7);
+    }
+    header { margin-bottom: 30px; }
+    h1 { font-size: 3rem; margin-bottom: 15px; }
+    p { font-size: 1.2rem; margin-bottom: 20px; }
+    .btn {
+      background: #ff0000;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 1.2rem;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #cc0000; }
+    section.videos {
+      margin-top: 50px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    iframe {
+      width: 100%;
+      height: 250px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 مرحبًا بكم في قناتي</h1>
+    <p>محتوى خيال علمي – تكنولوجيا – إبداع بلا حدود ✨</p>
+    <a href="https://www.youtube.com/" target="_blank" class="btn">اشترك الآن</a>
+  </header>
+
+  <section class="videos">
+    <!-- YouTube Short -->
+    <iframe src="https://www.youtube.com/embed/l0cLUjMPMHA" allowfullscreen></iframe>
+
+    <!-- YouTube Video -->
+    <iframe src="https://www.youtube.com/embed/rI-WNhoU_nw" allowfullscreen></iframe>
+
+    <!-- Facebook Videos -->
+    <iframe src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/share/r/16sYsEFvBP/&show_text=false" allowfullscreen></iframe>
+    <iframe src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/share/175MDv9Jdf/&show_text=false" allowfullscreen></iframe>
+  </section>
+
+  <!-- Facebook SDK (for proper embedding) -->
+  <div id="fb-root"></div>
+  <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v20.0"></script>
+</body>
+</html>
